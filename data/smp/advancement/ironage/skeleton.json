@@ -1,0 +1,32 @@
+{
+  "parent": "smp:ironage/set",
+  "criteria": {
+    "trigger": {
+      "conditions": {
+        "player": {
+          "type_specific": {
+            "type": "minecraft:player",
+            "stats": [
+              {
+                "type": "minecraft:killed",
+                "stat": "minecraft:skeleton",
+                "value": {
+                  "min": 50
+                }
+              }
+            ]
+          }
+        }
+      },
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "display": {
+    "description": "Kill 50 Skeletons",
+    "icon": {
+      "count": 1,
+      "id": "minecraft:skeleton_skull"
+    },
+    "title": "End of Skeletons!"
+  }
+}

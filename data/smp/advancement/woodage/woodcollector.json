@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:oak_log",
+      "count": 32
+    },
+    "title": "Wood Collector",
+    "description": "Obtain 32 Logs of any kind \n(Unlocks Wooden Pickaxe)"
+  },
+  "parent": "smp:woodage/root",
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:acacia_log",
+              "minecraft:birch_log",
+              "minecraft:cherry_log",
+              "minecraft:dark_oak_log",
+              "minecraft:jungle_log",
+              "minecraft:mangrove_log",
+              "minecraft:oak_log",
+              "minecraft:pale_oak_log",
+              "minecraft:spruce_log"
+            ],
+            "count": {
+              "min": 32,
+              "max": 65
+            }
+          }
+        ]
+      }
+    }
+  }
+}

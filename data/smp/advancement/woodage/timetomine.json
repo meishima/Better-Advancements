@@ -1,0 +1,18 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:wooden_pickaxe"
+    },
+    "title": "Time to Mine!",
+    "description": "Craft a Wooden Pickaxe \n(Unlocks Stone Tools)"
+  },
+  "parent": "smp:woodage/woodcollector",
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "minecraft:wooden_pickaxe"
+      }
+    }
+  }
+}

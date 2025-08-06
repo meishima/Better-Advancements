@@ -1,0 +1,22 @@
+{
+  "parent": "smp:stoneage/crop",
+  "criteria": {
+    "bred": {
+      "trigger": "minecraft:bred_animals"
+    }
+  },
+  "display": {
+    "description": "Breed an Animal",
+    "icon": {
+      "count": 1,
+      "id": "minecraft:chicken_spawn_egg"
+    },
+    "title": "Animal Breeder"
+  },
+  "requirements": [
+    [
+      "bred"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

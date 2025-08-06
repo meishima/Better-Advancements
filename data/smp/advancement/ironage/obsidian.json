@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:obsidian"
+    },
+    "title": "Going to Hell",
+    "description": "Obtain 10 Obsidian"
+  },
+  "parent": "smp:ironage/zombie",
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:obsidian",
+            "count": {
+              "min": 10
+            }
+          }
+        ]
+      }
+    }
+  }
+}

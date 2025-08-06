@@ -1,0 +1,20 @@
+{
+  "parent": "smp:ironage/root",
+  "criteria": {
+    "tamed_animal": {
+      "trigger": "minecraft:tame_animal",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:horse"
+        }
+      }
+    }
+  },
+  "display": {
+    "description": "Tame a Horse",
+    "icon": {
+      "id": "minecraft:lead"
+    },
+    "title": "Best Friend Forever"
+  }
+}
