@@ -1,0 +1,15 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:brewing_stand"
+    },
+    "title": "Potions!",
+    "description": "Brew a potion"
+  },
+  "parent": "smp:netherage/blaze",
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:brewed_potion"
+    }
+  }
+}

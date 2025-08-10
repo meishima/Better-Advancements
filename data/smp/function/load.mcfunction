@@ -10,5 +10,7 @@ advancement revoke @a everything
 advancement grant @a from smp:stoneage/root
 advancement grant @a from smp:woodage/root
 advancement grant @a from smp:ironage/root
+advancement grant @a from smp:netherage/root
+advancement grant @a from smp:voidage/root
 
 say reloaded!

@@ -1,0 +1,18 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:enchanting_table"
+    },
+    "title": "Void Age",
+    "description": "Craft a Crafting Table",
+    "background": "minecraft:block/end_stone"
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "minecraft:enchanting_table"
+      }
+    }
+  }
+}
